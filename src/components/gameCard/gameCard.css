@@ -1,0 +1,22 @@
+
+.Gamecard{
+    display: inline-block;
+}
+ .btn{
+    margin-bottom: 10px;
+ }
+
+@media (max-width:800px) {
+
+    .Container{
+        width:100%;
+     padding-right: 0;
+      padding-left: 0;
+
+
+
+    }
+  
+
+
+}

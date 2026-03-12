@@ -1,0 +1,235 @@
+/* 
+.login {
+  background-image: url('/public/assets/login/wp4846977.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  You can also specify the background position, if needed
+  background-position: center center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height:815px;
+  z-index: -1;
+  overflow: hidden;
+}
+.login
+.loginWrapper {
+  width: 170%;
+  height: 70%;
+  display: flex;
+
+}
+
+.loginLeft
+.loginRight {
+
+  display: flex;
+  flex-direction: column;
+
+
+
+  
+}
+
+.loginBox
+.loginInput{
+  backdrop-filter: blur(10px);
+  background-color: rgba(183, 180, 180, 0.03); 
+  height: 50px;
+border-radius: 0px;
+border-left: none;
+border-right: none;
+border-top: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    font-size: 18px;
+    padding-left: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    width: 370px;
+
+   
+  
+}
+.Logo {
+  background-image: url('/public/assets/login/logo.png');
+  background-repeat: no-repeat;
+
+   margin-left: 50px;
+  height: 310px;
+
+}
+
+.loginDesc {
+  font-size: 24px;
+margin-top: -50px;
+  color:white;
+  margin-left: 50px;
+}
+.loginRight
+.loginBox {
+margin-right: 50px;
+  width: 450px;
+ 
+   margin-left: 150px;
+    height: 500px;
+    padding: 20px;
+   padding-top: 50px;
+    backdrop-filter: blur(10px);
+    background-color: rgba(79, 78, 78, 0.076); 
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.loginRegisters {
+  font-size: 50px;
+  color: white;
+ margin-left: 150px; 
+ font-weight: bold;
+ 
+}
+
+
+.loginBox
+.loginButton{
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(198, 45, 102);
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.loginBox
+
+.loginForgot {
+  margin: 10px;
+    text-align: end;
+    color: #ffffff;
+}
+.loginRight
+.loginBox
+.loginRegister{
+ 
+    align-self: center;
+
+    color: white;
+  
+}
+.loginRegisterSpan {
+  align-self: center;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+}
+
+.divInput{
+  margin-top: 20px;
+ 
+}
+.icon{
+  color: white;
+  font-size: 20px;
+  margin-top: 20px;
+  margin-right: 10px;
+ 
+} */
+/* .container {
+  background-color: #f19797;
+  max-width: 100% ;
+
+} */
+.myComtainer {
+  /* background-color: #f19797; */
+  width: 100vw;
+  height: 100vh;
+  background-image: url('/public/assets/login/Maskgroup.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+.inputForm{
+  width: 300px;
+ 
+}
+
+
+.myform {
+  margin:20px;
+  /* background-color: #fcfca3; */
+}
+
+.mylogo {
+margin-left: 50px;
+}
+
+.myimg{
+float: right;
+margin-top: 40px;
+    }
+
+
+    .mytext{
+   
+      margin-left: 40px;
+    }
+
+
+
+
+@media (max-width:992px) {
+
+  .mylogo {
+    height: 100px;
+    margin-left: 40px;
+    margin-bottom: -30px;
+
+  }
+  .mytext{
+   
+    font-size: small;
+  }
+  .myform {
+    margin:20px;
+    display: block;
+    margin: 0 auto;
+  
+  }
+  .myimg{
+    display: none;
+      }
+      
+      .inputForm{
+      margin-left: 20px;
+      float: left;
+     /* text-align: center;
+     justify-content: center; */
+       
+      }
+}
+
+@media (max-width:766px) {
+  /* .col2 {
+    background-color: rgb(165, 60, 60);
+   
+  } */
+  .myimg{
+display: none;
+  }
+  .mylogo {
+    height: 60px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 19px;
+  }
+ 
+  .mytext{
+    font-size: small;
+    font-weight: normal;
+    text-align: center;
+  }
+ 
+}

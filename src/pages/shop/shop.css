@@ -1,0 +1,11 @@
+.homeContainer{
+    display: flex;
+    width: 100%;
+}
+
+.bodyShop{
+background-image: url('/public/assets/bg1.jpg');
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+}

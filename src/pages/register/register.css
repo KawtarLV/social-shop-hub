@@ -1,0 +1,316 @@
+.bg {
+  background-image: url('/public/assets/login/bg1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* You can also specify the background position, if needed */
+  background-position: center center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height:815px;
+  
+}
+.box{
+
+  display: flex;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  background-color: rgba(183, 180, 180, 0.03); 
+  width: 90%;
+  height: 90%;
+
+
+}
+.boxLeft {
+
+  margin-right: 50px;
+  width: 450px;
+ 
+
+    height: 500px;
+
+}
+.boxRight {
+
+  margin-top: 50px;
+  margin-right: 50px;
+  width: 450px;
+ 
+
+    height: 500px;
+
+}
+.boxRight
+.boxLeft {
+
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(10px);
+  background-color: rgba(79, 78, 78, 0.076);
+
+
+  
+}
+.boxLeftTop {
+  font-size: 30px;
+  background-image: url('/public/assets/login/logoWhite.png');
+  background-repeat: no-repeat;
+
+   margin-left: 50px;
+  height: 140px;
+    margin-left: -100px;
+}
+.FInput{
+  
+  backdrop-filter: blur(10px);
+  background-color: rgba(183, 180, 180, 0.03); 
+  height: 40px;
+border-radius: 0px;
+border-left: none;
+border-right: none;
+border-top: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    font-size: 18px;
+    padding-left: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+
+  width: 395px;
+ 
+
+
+    padding: 20px;
+margin: 10px;
+}
+.Bspan {
+  display: none;
+  margin-left: 10px;
+  color: aliceblue;
+}
+/* .box  table {
+margin-top: 40px;
+background-color: rgb(155, 200, 239);
+width: 90%;
+height: 70%;
+}
+.box  tr {
+  background-color: rgb(41, 150, 246);
+
+height: 10%;
+  } */
+
+.boxRadio{
+    display: flex;
+    margin-left: 20px;
+}
+.inputGroup{
+
+  color: aliceblue;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+
+}
+.radio {
+margin-left: 70px;
+
+}
+
+.condition{
+  display: flex;
+}
+.labelText{
+  color: white;
+  margin-top: 40px;
+margin-left: 10px;
+}
+
+
+.button {
+  margin-top: 40px;
+margin-left: 240px;
+width: 200px;
+height: 50px;
+border-radius: 50px;
+border: 4px solid white;
+color: white;
+background-color: rgba(183, 180, 180, 0.03);
+
+}
+.button:hover {
+  background-color: #24712b ;
+}
+
+
+
+
+
+
+
+
+ .checkbox-wrapper-5 .check {
+  margin-top: 40px;
+  --size: 24px;
+
+  position: relative;
+  background: linear-gradient(90deg,#23902c , #55ea82);
+  line-height: 0;
+  perspective: 400px;
+  font-size: var(--size);
+}
+
+.checkbox-wrapper-5 .check input[type="checkbox"],
+.checkbox-wrapper-5 .check label,
+.checkbox-wrapper-5 .check label::before,
+.checkbox-wrapper-5 .check label::after,
+.checkbox-wrapper-5 .check {
+  appearance: none;
+  display: inline-block;
+  border-radius: var(--size);
+  border: 0;
+  transition: .35s ease-in-out;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.checkbox-wrapper-5 .check label {
+  width: calc(2.2 * var(--size));
+  height: var(--size);
+  background: #d7d7d7;
+  overflow: hidden;
+}
+
+.checkbox-wrapper-5 .check input[type="checkbox"] {
+  position: absolute;
+  z-index: 1;
+  width: calc(.8 * var(--size));
+  height: calc(.8 * var(--size));
+  top: calc(.1 * var(--size));
+  left: calc(.1 * var(--size));
+  background: linear-gradient(45deg, #dedede, #ffffff);
+  box-shadow: 0 6px 7px rgba(0,0,0,0.3);
+  outline: none;
+  margin: 0;
+}
+
+.checkbox-wrapper-5 .check input[type="checkbox"]:checked {
+  left: calc(1.3 * var(--size));
+}
+
+.checkbox-wrapper-5 .check input[type="checkbox"]:checked + label {
+  background: transparent;
+}
+
+.checkbox-wrapper-5 .check label::before,
+.checkbox-wrapper-5 .check label::after {
+  content: "· ·";
+  position: absolute;
+  overflow: hidden;
+  left: calc(.15 * var(--size));
+  top: calc(.5 * var(--size));
+  height: var(--size);
+  letter-spacing: calc(-0.04 * var(--size));
+  color: #9b9b9b;
+  font-family: "Times New Roman", serif;
+  z-index: 2;
+  font-size: calc(.6 * var(--size));
+  border-radius: 0;
+  transform-origin: 0 0 calc(-0.5 * var(--size));
+  backface-visibility: hidden;
+}
+
+.checkbox-wrapper-5 .check label::after {
+  content: "●";
+  top: calc(.65 * var(--size));
+  left: calc(.2 * var(--size));
+  height: calc(.1 * var(--size));
+  width: calc(.35 * var(--size));
+  font-size: calc(.2 * var(--size));
+  transform-origin: 0 0 calc(-0.4 * var(--size));
+}
+
+.checkbox-wrapper-5 .check input[type="checkbox"]:checked + label::before,
+.checkbox-wrapper-5 .check input[type="checkbox"]:checked + label::after {
+  left: calc(1.55 * var(--size));
+  top: calc(.4 * var(--size));
+  line-height: calc(.1 * var(--size));
+  transform: rotateY(360deg);
+}
+
+.checkbox-wrapper-5 .check input[type="checkbox"]:checked + label::after {
+  height: calc(.16 * var(--size));
+  top: calc(.55 * var(--size));
+  left: calc(1.6 * var(--size));
+  font-size: calc(.6 * var(--size));
+  line-height: 0;
+}
+
+
+
+
+
+
+.myCoNtainer {
+  /* background-color: #f19797; */
+  width: 100vw;
+  height: 100vh;
+  background-image: url('/public/assets/login/Maskgroup.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+
+.mylogo {
+    margin-left: 40px;
+    height: 100px;
+    
+}
+
+.myForm {
+  margin:40px;
+
+}
+.control {
+  border-color: #24712b ;
+}
+.btn {
+  background-color:#24712b ;
+}
+
+.IMAGE{
+  margin: 20px;
+  margin-top: 100px;
+  margin-left: 60px;
+  float: left;
+      }
+
+
+      @media (max-width:992px) {
+
+        .myLogo {
+          height: 90px;
+          margin-left: 40px;
+          margin-bottom: -30px;
+      
+        }
+      
+      }
+      
+      @media (max-width:766px) {
+    
+      .mycol{
+        display: none;
+      }
+        .IMAGE{
+      display: none;
+        }
+        .myLogo {
+          height: 70px;
+          margin-bottom: 20px;
+          margin-top: 19px;
+        }
+
+       
+      }
